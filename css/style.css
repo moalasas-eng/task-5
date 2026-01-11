@@ -1,0 +1,143 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    height: 2000px;
+    background-image: url(../imges/شعب\ 0.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.div1{
+    width: 2000px;
+    height: 1300px;
+    border: 3px solid rgb(46, 9, 252);
+    border-radius: 20px;
+    background-color: black;
+    margin: 200 300;
+    background-image: url(../imges/شعب\ 3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.div2{
+    width: 1800px;
+    height: 1100px;
+    border: 3px solid rgb(12, 8, 241);
+    border-radius: 20px;
+    background-color: black;
+    margin: 100 100;
+    background-image: url(../imges/شعب\ 2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div2:hover{
+    background-image: url(../imges/شعب\ 5.jpg);
+}
+.div3{
+    width: 1600px;
+    height: 900px;
+    border: 3px solid rgb(31, 8, 238);
+    border-radius: 20px;
+    background-color: black;
+    margin: 100 100;
+    background-image: url(../imges/شعب\ 4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.div4{
+    width: 1400px;
+    height: 300px;
+    border: 5px dashed rgb(20, 214, 248);
+    margin: 100 100;
+}
+.div5{
+    width: 1400px;
+    height: 300px;
+    border: 5px dashed rgb(20, 214, 248);
+    margin: 100 100;
+}
+.div6{
+    width: 870px;
+    height: 250;
+    border: 3px solid rgb(58, 7, 241);
+    border-radius: 15px;
+    float: left;
+    margin: 25 0 25 25 ;
+    background-color: rgb(144, 240, 208);
+}
+.div7{
+    width: 465px ;
+    height: 250px ;
+    border: 3px solid rgb(33, 9, 252);
+    background-image: url(../imges/شعب\ 6.jpg);    
+    background-size: cover;
+    border-radius: 15px;
+    float: left;
+    margin: 25 25 25 0;
+}
+.div8{
+    width: 465px ;
+    height: 250px ;
+    border: 3px solid rgb(43, 6, 253);
+    background-image: url(../imges/شغب\ 7.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    border-radius: 15px;
+    float: left;
+    margin: 25 0 25 25 ;
+}
+.div9{
+    width: 870px;
+    height: 250;
+    border: 3px solid rgb(53, 9, 247);
+    border-radius: 15px;
+    float: left;
+    margin: 25 25 25 0;
+    background-color: rgb(144, 240, 208);
+}
+.div10{
+    width: 200px;
+    height: 200px;
+    border: 3px solid rgb(17, 17, 17);
+    border-radius: 50%;
+    margin: 22 140;
+    background-image: url(../imges/شعب\ 4.jpg);
+    background-attachment: fixed;
+}
+.div11{
+    width: 200px;
+    height: 200px;
+    border: 3px solid rgb(12, 12, 12);
+    border-radius: 50%;
+    margin: 22 140;
+    background-image: url(../imges/شعب\ 4.jpg);
+    background-attachment: fixed;
+}
+.par1{
+    font-size: 30px;
+    text-transform: capitalize;
+    padding: 0 20;
+    color: blue;
+    text-align: center;
+}
+.par2{
+    font-size: 30px;
+    text-transform: capitalize;
+    padding: 0 20;
+    color: blue;
+    text-align: center;
+}
+.div6:hover{
+    background-color: blue;
+}
+.div9:hover{
+    background-color: blue;
+}
+.par1:hover{
+    color: aqua;
+}
+.par2:hover{
+    color: aqua;
+}
